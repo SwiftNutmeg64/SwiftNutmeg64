@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello there, I'm SwiftNutmeg64 📚
 
-<!--
-**SwiftNutmeg64/SwiftNutmeg64** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · Exploring distributed systems
 
-Here are some ideas to get you started:
+Hi there. Mobile developer, Swift & iOS enjoyer. Loves cooking and football.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Who am I:** DevOps engineer · Go & Docker.
+
+**Spoken languages:** Speaks Croatian, Bulgarian & a bit of Turkish
+
+**Things I'm into:** performance and web performance
+
+**Fun fact:** My editor config is older than some of my repos.
